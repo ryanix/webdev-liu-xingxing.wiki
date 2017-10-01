@@ -6,3 +6,16 @@ This Web Application I will be creating, is some kind of forum for movie lovers 
 * Movie item:
 * Collection of Movies, 
 * Movie Post
+
+### Potential human users:
+* registered user
+* administrator
+* anonymous user
+
+### Potential goals users can achieve 
+* 
+* 
+* 
+### Relationship between different types of Users
+
+
