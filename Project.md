@@ -20,8 +20,20 @@ This Web Application I will be creating, is some kind of forum for movie lovers 
   4. can post new post
   5. can edit old post
   6. can delete old post
-  7. can follow other users
-  8. can unfollow other users
+  7. can add other users as friend
+  8. can delete other users from friend
 ### Relationship between different types of Users
+  1. user can view other users' post
+  2. user can add other users as friend
+  3. user can remove other users from friends
 
+### Relationship between users and domain objects
+  1. user search for movie information
+  2. user add movie to his/her own collection
+  3. user post review about movie
+  4. user view other posts about movie
 
+### Relation between domain objects
+  1. Movie is the basic item of the domain object
+  2. Movie collection consists of lots of movies
+  3. Posts are created based on each movie
