@@ -13,9 +13,15 @@ This Web Application I will be creating, is some kind of forum for movie lovers 
 * anonymous user: can only search for movie info, and view posts from registered users
 
 ### Potential goals users can achieve 
-* registered user: 1. 
-* 
-* 
+* registered user: 
+  1. can search for basic movie information 
+  2. can add movie to his/her own movie collection 
+  3. can remove movie from the collection.
+  4. can post new post
+  5. can edit old post
+  6. can delete old post
+  7. can follow other users
+  8. can unfollow other users
 ### Relationship between different types of Users
 
 
